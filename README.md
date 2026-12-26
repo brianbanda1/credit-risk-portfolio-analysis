@@ -70,3 +70,10 @@ An end-to-end credit risk analytics project focused on auditability, transparent
 1. Load `credit_risk_cleaned_v2.csv` into a SQL database as `credit_risk` and run `01_risk_segmentation.sql`.
 2. The Power BI file will be added later. The dashboard is shown above.
 3. Filter on `int_rate_missing_flag = 0` to check results without imputed rates.
+
+## Author
+
+**Brian Banda**  
+Economist | Credit Risk & Data Analytics Professional
+
+[LinkedIn](https://linkedin.com/in/brianbanda-296233128) | [GitHub Profile](https://github.com/brianbanda1)
